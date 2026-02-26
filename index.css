@@ -1,0 +1,115 @@
+.header {
+   display: flex; 
+   justify-content: space-between;
+   border: 1px solid #ccc;
+}
+.logo img {
+    width: 75px;
+}
+.nav-items {
+    display: flex;
+}
+.nav-items ul {
+    display: flex;
+    align-items: center;
+}
+.nav-items ul li {
+    padding-right: 35px;
+    list-style: none;
+    font-size: 18px;
+}
+.nav-items ul li a {
+    text-decoration: none;
+    color: #2100ee;
+}
+.nav-items ul li a:hover {
+    color: black;
+}
+.search {
+    width: 100%;
+    text-align: center;
+    padding:15px 0;
+}
+.rest-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+.res-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    cursor: pointer;
+    background-color: rgb(223 245 240);
+    margin: 5px;
+}
+.res-card:hover {
+    background-color: cyan;
+}
+.rest-logo {
+    width: 100%;
+}
+.footer {
+    width: 100%;
+    padding: 15px 0;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+.footer span {
+    padding-left: 10px;
+}
+ul.footer-items  {
+    display: flex;
+    margin: 0;
+    float: right;
+}
+ul.footer-items li {
+    padding-right: 35px;
+    list-style: none;
+    font-size: 18px;
+}
+ul.footer-items li a {
+    text-decoration: none;
+    color: #2100ee;
+}
+ul.footer-items li a:hover {
+    text-decoration: underline;
+    color: black;
+}
+.filterlist {
+    width: 100%;
+    display: contents;
+}
+.search .search-btn {
+    background: #6bc9ed;
+    padding: 7px 14px;
+    color: #fff;
+    border: 1px solid #6bc9ed;
+    border-radius: 15px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.search .filter-btn {
+    background: #6bc9ed;
+    padding: 7px 14px;
+    color: #fff;
+    border: 1px solid #6bc9ed;
+    border-radius: 15px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.search .filter-btn-reset {
+    background: transparent;
+    padding: 7px 14px;
+    border-radius: 15px;
+    margin-left: 10px;
+    border: 1px solid #6bc9ed;
+    cursor: pointer;
+}
+.login {
+    background: #6bc9ed;
+    margin-right: 20px;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 15px;
+    color: #fff;
+    cursor: pointer;
+}

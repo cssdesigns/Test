@@ -1,0 +1,36 @@
+{
+  "name": "react-app",
+  "version": "1.0.0",
+  "description": "This is React",
+  "keywords": [],
+  "homepage": "https://github.com/Ganapathi429/Ganapathi-React#readme",
+  "bugs": {
+    "url": "https://github.com/Ganapathi429/Ganapathi-React/issues"
+  },
+  "engines": {
+    "parcel": "^2.16.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ganapathi429/Ganapathi-React.git"
+  },
+  "license": "ISC",
+  "author": "Ganapathi",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "Jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.1"
+  },
+  "browserslist": [
+    "last 5 versions"
+  ]
+}
